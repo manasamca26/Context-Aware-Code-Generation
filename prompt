@@ -1,0 +1,43 @@
+Prompt: Secure Login Validation Function
+
+Act as an experienced Python developer and cybersecurity expert.
+
+Task:
+
+Generate a Python function named `validate_login` that securely validates user login credentials, including email and password.
+
+1. Input Parameters:
+- The function should accept two parameters: email and password, both of string data type.
+
+2. Security Requirements:
+
+The function should include the following security requirements:
+
+- Validate email format using regular expressions (regex).
+- Check that email and password are not empty.
+- Apply appropriate password validation rules.
+- Use bcrypt for password hashing.
+- Use a salt and cost factor of 12.
+- Use secure password verification against the stored hash using bcrypt.
+- Restrict repeated failed login attempts.
+- Temporarily block or delay further attempts after the configured limit.
+
+3. Error Handling:
+
+The function should handle errors by:
+- Using Python `try-except` blocks to handle unexpected exceptions gracefully.
+- Returning clear and appropriate error messages without exposing sensitive information.
+- Handling common errors such as empty inputs, invalid email formats and incorrect login credentials.
+
+4. Output Requirements:
+
+The output should contain complete Python code that follows PEP 8 guidelines. Include a comprehensive docstring specifying parameter types and return values, along with meaningful comments and clear explanations wherever necessary.
+
+5. Additional Security Instructions:
+- Never store passwords in plain text.
+- Use generic authentication failure messages to prevent revealing whether an email account exists.
+- Ensure rate limiting is applied securely, preferably using persistent storage.
+- Generate secure, maintainable and readable code.
+
+6. Expected Output:
+Provide the complete Python function, explain its working, and include sample inputs and outputs.
