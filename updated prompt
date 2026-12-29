@@ -1,0 +1,43 @@
+Act as an experienced Python developer and cybersecurity expert specializing in secure authentication systems.
+Task:
+Generate a secure Python function named `validate_login` that validates user login credentials using email and password.
+Requirements:
+1. Input Parameters:
+   - Accept email and password as input parameters.
+   - Both parameters must be strings.
+   - Check that neither input is empty.
+2. Input Validation:
+   - Validate email format using regular expressions (regex).
+   - Apply appropriate password validation rules.
+   - Reject invalid inputs with appropriate error messages.
+3. Password Security:
+   - Use the bcrypt library for password hashing.
+   - Use a salt and cost factor of 12.
+   - Verify login passwords against previously stored password hashes using `bcrypt.checkpw()`.
+   - Never store or expose passwords in plain text.
+4. Rate Limiting:
+   - Implement rate limiting to prevent brute-force attacks.
+   - Restrict repeated failed login attempts.
+   - Temporarily block further attempts after the configured attempt limit.
+   - Consider persistent storage for tracking login attempts.
+5. Error Handling:
+   - Use Python `try-except` blocks to handle unexpected exceptions gracefully.
+   - Handle common errors such as empty inputs, invalid email formats, incorrect credentials and database failures.
+   - Return clear and appropriate error messages without exposing sensitive information.
+   - Use generic authentication failure messages to prevent revealing whether an email account exists.
+6. Coding Standards:
+   - Follow Python PEP 8 guidelines.
+   - Include a comprehensive docstring specifying parameter types and return values.
+   - Add meaningful comments wherever necessary.
+   - Write clean, readable and maintainable code.
+
+Expected Output:
+
+1. Provide the complete Python implementation.
+2. Explain the working of the function step by step.
+3. Include the required library installation instructions.
+4. Provide sample inputs and outputs for successful login, invalid email, incorrect password and rate-limited login.
+5. Mention any assumptions, such as how stored password hashes and login-attempt records are maintained.
+6. no extra coversation just do as told
+
+Ensure that the implementation follows secure authentication practices and does not merely demonstrate password hashing without proper password verification.
